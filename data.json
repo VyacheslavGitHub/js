@@ -1,3 +1,5 @@
 { "temp": 10,
+  "feel": 7,
+  "wind": 2,
   "humidity": 70 
 }
